@@ -1,5 +1,5 @@
 ## Summary
-Soil Restoration Coordinator for urban soil health management.
+Soil Restoration Coordinator for urban soil health.
 ## Changes
-- Soil restoration contract (150+ lines)
-- Project & composting program management
+- Soil restoration contract
+- Composting programs
